@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: rgba(58, 114, 197, 1);
+  --color-grayback: rgba(209, 220, 240, 1);
+  --color-blue-profile: rgba(94, 197, 241, 1);
+  --color-purple-profile: rgba(203, 116, 255, 1);
+  --color-green-profile: rgba(69, 218, 132, 1);
+  --color-orange-profile: rgba(255, 118, 12, 1);
+}
+
+@layer base {
+  h2 {
+    @apply text-3xl font-bold;
+  }
+  h3 {
+    @apply font-semibold text-3xl;
+  }
+  p {
+    @apply text-justify;
+  }
+}
